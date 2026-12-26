@@ -6,6 +6,18 @@ This document describes the datasets used in the brain tumour MRI classification
 
 ---
 
+## Where to place the datasets
+
+The scripts expect these folders at the top of the repository. Git ignores them.
+
+| Folder | Dataset |
+|---|---|
+| `BrainTumorDataset` | Bhuvaji, with the folders `Training` and `Testing` |
+| `brisc2025` | BRISC 2025, with `classification_task/test` |
+| `BDNeuro-MRI A Bangladeshi Clinical Brain Tumor MRI` | BDNeuro-MRI, with `test` |
+
+---
+
 ## 1. Bhuvaji Brain Tumour MRI Dataset
 
 **Source:** Kaggle – Brain Tumor Classification (MRI)  
@@ -61,6 +73,17 @@ Dataset/
 
 The research workflow uses its own training, validation, and testing partition. Therefore, the original directory structure should not be confused with the final experimental split.
 
+### Repeated images
+
+The collection holds 3,264 files but only 2,870 different images. A random split therefore places copies of training images in the validation and test partitions.
+
+| Partition | Images | Copies of training images | Near matches | Clean |
+|---|---:|---:|---:|---:|
+| Validation | 490 | 72 | 92 | 326 |
+| Testing | 489 | 77 | 97 | 315 |
+
+A copy has identical pixels. A near match has a perceptual-hash distance of at most 5 bits or a cross-correlation of at least 0.98. The group of every image is listed in `Reproduction/Data/split_manifest.csv`.
+
 ### Important Note
 
 The partitioning was performed at image level because patient identifiers were unavailable. Consequently, patient-independent separation cannot be established.
@@ -70,9 +93,9 @@ The partitioning was performed at image level because patient identifiers were u
 ## 2. BRISC 2025 – Brain Tumour MRI Dataset
 
 **Dataset:** BRISC (BRain tumor Image Segmentation & Classification)  
-**Reference:** Fateh et al., *BRISC: Annotated Dataset for Brain Tumor Segmentation and Classification with Swin-HAFNet*.  
-**Preprint:** arXiv:2506.14318  
-**URL:** https://arxiv.org/abs/2506.14318
+**Reference:** Fateh et al., *BRISC: Annotated dataset for brain tumor segmentation and classification*, Scientific Data 13, 361 (2026).  
+**DOI:** https://doi.org/10.1038/s41597-026-06753-y  
+**Preprint:** https://arxiv.org/abs/2506.14318
 
 ### Dataset Overview
 
@@ -174,7 +197,7 @@ The classification task is used for four-class image classification. The segment
 
 ### Citation
 
-Fateh, A., Rezvani, Y., Moayedi, S., Rezvani, S., Fateh, F., Fateh, M., and Abolghasemi, V. (2025). *BRISC: Annotated Dataset for Brain Tumor Segmentation and Classification with Swin-HAFNet*. arXiv preprint arXiv:2506.14318.
+Fateh, A., Rezvani, Y., Moayedi, S., Rezvani, S., Fateh, F., Fateh, M., and Abolghasemi, V. (2026). *BRISC: Annotated dataset for brain tumor segmentation and classification*. Scientific Data, 13, 361. https://doi.org/10.1038/s41597-026-06753-y
 
 ---
 
@@ -272,6 +295,13 @@ A 64-bit Discrete Cosine Transform (DCT)-based perceptual hashing method was use
 
 A Hamming distance threshold of ≤5 was used to flag potential perceptual matches.
 
+### 4.3 Result
+
+| Test set | Images | Exact copies of internal images | Further perceptual matches | No match |
+|---|---:|---:|---:|---:|
+| BRISC | 1,000 | 278 | 1 | 721 |
+| BDNeuro-MRI | 889 | 250 | 92 | 547 |
+
 ### Interpretation and Limitations
 
 The following distinctions are important when interpreting the audit:
@@ -299,4 +329,4 @@ The overlap audit should be interpreted as an image-level integrity assessment, 
 
 ---
 
-**Note:** This repository contains the MATLAB source code and documentation associated with the research. Dataset files, trained model weights, generated experimental results, and manuscript figures are maintained separately.
+**Note:** Dataset files are not part of this repository. The trained models are in `TrainedModels`, and the image-level results are in `Reproduction/Data`.

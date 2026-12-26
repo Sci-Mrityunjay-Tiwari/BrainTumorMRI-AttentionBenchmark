@@ -6,7 +6,7 @@ This repository and its contents, including source code, MATLAB scripts, impleme
 
 ## 1. No License Granted
 
-No permission, licence, or other rights are granted to any person or organisation to:
+Except for the verification permission in Section 2, no permission, licence, or other rights are granted to any person or organisation to:
 
 - Copy, reproduce, or redistribute the source code.
 - Modify, adapt, or create derivative works.
@@ -14,13 +14,15 @@ No permission, licence, or other rights are granted to any person or organisatio
 - Distribute, sublicense, sell, or commercially exploit any part of this repository.
 - Incorporate the code into other software, products, or services.
 
-Any such use requires prior written permission from the copyright holder.
+Any other use requires prior written permission from the copyright holder.
 
-## 2. Viewing and Access
+## 2. Viewing, Access, and Verification
 
 The repository may be publicly accessible for viewing and informational purposes.
 
-Public availability does not constitute permission to reuse, modify, reproduce, or distribute its contents.
+**Verification permission.** Reviewers and readers may download and run the unmodified code only to verify the results of the associated paper. All other rights remain reserved.
+
+Apart from this permission, public availability does not constitute permission to reuse, modify, reproduce, or distribute its contents.
 
 Access through GitHub remains subject to GitHub's applicable Terms of Service.
 

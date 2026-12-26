@@ -28,16 +28,32 @@ bdneuroFile = fullfile(predictionDir, ...
 assert(isfile(briscFile), 'BRISC prediction CSV not found.');
 assert(isfile(bdneuroFile), 'BDNeuro prediction CSV not found.');
 
-%% 2. Verify workspace variables
+%% 2. Build the exclusion lists from the two saved audits
+% Run audit_external_dataset_duplicates.m and audit_perceptual_duplicates.m
+% first. An external image is excluded if an internal image has the same
+% SHA-256 hash or a perceptual hash within 5 bits.
 
-assert(exist('briscCombined','var') == 1, ...
-    'briscCombined is missing from the workspace.');
+E = load(fullfile(rootDir, 'EvaluationResults', ...
+    'external_duplicate_audit.mat'), 'auditTable');
+Q = load(fullfile(rootDir, 'EvaluationResults', ...
+    'perceptual_duplicate_audit.mat'), 'results');
 
-assert(exist('bdneuroCombined','var') == 1, ...
-    'bdneuroCombined is missing from the workspace.');
+auditDataset = string(E.auditTable.Dataset);
+auditHash = string(E.auditTable.SHA256);
+auditPath = string(E.auditTable.FilePath);
 
-briscExcludedPaths = string(briscCombined(:));
-bdneuroExcludedPaths = string(bdneuroCombined(:));
+isExact = ismember(auditHash, auditHash(auditDataset == "Bhuvaji"));
+isNear = Q.results.HammingDistance <= 5;
+
+briscExcludedPaths = unique([ ...
+    auditPath(isExact & auditDataset == "BRISC_Test"); ...
+    string(Q.results.ExternalFile(isNear & ...
+        string(Q.results.ExternalDataset) == "BRISC_Test"))]);
+
+bdneuroExcludedPaths = unique([ ...
+    auditPath(isExact & auditDataset == "BDNeuro_Test"); ...
+    string(Q.results.ExternalFile(isNear & ...
+        string(Q.results.ExternalDataset) == "BDNeuro_Test"))]);
 
 %% 3. Define class order
 
@@ -94,6 +110,10 @@ fprintf('BRISC remaining: %d\n', height(briscFiltered));
 fprintf('\nBDNeuro original images: %d\n', height(bdneuroTable));
 fprintf('BDNeuro excluded: %d\n', sum(~bdneuroKeep));
 fprintf('BDNeuro remaining: %d\n', height(bdneuroFiltered));
+
+if height(briscFiltered) ~= 721 || height(bdneuroFiltered) ~= 547
+    warning('The study kept 721 BRISC and 547 BDNeuro-MRI images. Check the datasets and paths.');
+end
 
 %% 6. Calculate metrics
 

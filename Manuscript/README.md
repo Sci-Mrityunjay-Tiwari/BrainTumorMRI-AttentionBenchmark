@@ -1,15 +1,14 @@
-# Research Manuscript
+# Manuscript
 
-### Attention-Augmented EfficientNet Transfer Learning for Four-Class Brain Tumour MRI Classification: Systematic Benchmarking, Attention Ablation, and Overlap-Audited External Evaluation
+**Title:** Adaptive Attention for Brain Tumour MRI Classification: Quantifying Image Overlap and Preprocessing Sensitivity
 
-This manuscript investigates deep learning-based brain tumour classification using MRI images, focusing on EfficientNet-B0 and attention-enhanced architectures.
+**Status:** in preparation. No publication or acceptance is claimed. The reference and DOI will be added here when they exist.
 
-**Key Contributions:**
-- Systematic benchmarking of multiple deep learning architectures for four-class brain tumour classification.
-- Attention ablation experiments examining the individual contributions of channel attention and spatial attention, alongside their combined CBAM configuration.
-- Evaluation of attention-enhanced EfficientNet-B0 for medical image classification.
-- External dataset evaluation incorporating exact-duplicate and perceptual-similarity audits to investigate potential cross-dataset image overlap.
+**Contributions**
 
-**Manuscript / Publication Link:**
-
-[Insert publication link here]
+| Contribution | Where to find it |
+|---|---|
+| Adaptive Attention module with a gate that can be switched off | `Scripts/Attention_Layers_Scripts/AdaptiveAttentionLayer.m` |
+| Accuracy for copies, near matches and clean images | `Reproduction/Data/split_manifest.csv` |
+| Overlap audit of two external test sets | `Scripts/Evaluation_Scripts` |
+| Tests of the gate, the resizing method and the Grad-CAM maps | `Reproduction` |

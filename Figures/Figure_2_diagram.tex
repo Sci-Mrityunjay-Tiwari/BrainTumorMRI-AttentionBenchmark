@@ -1,0 +1,33 @@
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage[scaled=.92]{helvet}\renewcommand{\familydefault}{\sfdefault}\usepackage{amsmath,amssymb}
+\usepackage{tikz}\usetikzlibrary{positioning,arrows.meta,fit,backgrounds,calc}
+\definecolor{ink}{HTML}{1F2933}\definecolor{blu}{HTML}{1F5A8C}\definecolor{org}{HTML}{B4530A}\definecolor{grn}{HTML}{1B6E53}\definecolor{gry}{HTML}{6B6B6B}\definecolor{pur}{HTML}{6A3D8F}
+\begin{document}\fontsize{8}{9.6}\selectfont
+\begin{tikzpicture}[>={Stealth[length=1.7mm]},x=1mm,y=1mm,
+ b/.style={draw=#1!75!black,fill=#1!7,rounded corners=1mm,line width=.5pt,align=center,inner sep=1.2mm,text=ink,minimum height=9mm}, b/.default=gry,
+ l/.style={->,line width=.6pt,draw=ink}, o/.style={circle,draw=ink,fill=white,line width=.5pt,inner sep=.3mm,font=\fontsize{9}{9}\selectfont}, t/.style={text=gry!90!black,font=\fontsize{7.2}{8.6}\selectfont,align=center}]
+\node[b,minimum width=17mm,minimum height=13mm] (x) at (8.5,30){MRI slice\\$224{\times}224{\times}3$};
+\node[b,minimum width=23mm,minimum height=13mm] (bb) at (33.5,30){EfficientNet-B0\\backbone\\(ImageNet)};
+\coordinate (f) at (50,30); \node[t,anchor=south] at (47.6,30){$\mathbf F$}; 
+% identity
+\node[b,minimum width=62mm] (id) at (87,54){\textbf{Identity branch}\quad $\mathbf F$ unchanged};
+\node[b=blu,minimum width=62mm,minimum height=11mm] (ch) at (87,38.5){\textbf{Channel branch}\quad $\mathbf F_c=\mathbf M_c(\mathbf F)\otimes\mathbf F$\\avg + max pool, shared MLP ($1280{\to}80{\to}1280$), $\sigma$};
+\node[b=grn,minimum width=62mm,minimum height=11mm] (sp) at (87,21.5){\textbf{Spatial branch}\quad $\mathbf F_s=\mathbf M_s(\mathbf F)\otimes\mathbf F$\\channel avg + max, $7{\times}7$ convolution, $\sigma$};
+\node[b=org,minimum width=62mm,minimum height=11mm] (gt) at (87,5){\textbf{Gating network}\\global avg pool, MLP ($1280{\to}80{\to}3$), softmax};
+\node[o] (m1) at (123.5,54){$\times$}; \node[o] (m2) at (123.5,38.5){$\times$}; \node[o] (m3) at (123.5,21.5){$\times$};
+\node[o] (s) at (136,38.5){$+$};
+\node[b=pur,minimum width=30mm,minimum height=30mm] (hd) at (161,38.5){\textbf{Classifier}\\[.6mm]global avg pool\\FC 256, BN, ReLU\\dropout 0.5\\FC 4, softmax};
+\node[t] at (161,15.5){glioma, meningioma,\\no tumour, pituitary};
+\draw[l] (x)--(bb); \draw[line width=.6pt,draw=ink] (bb.east)--(f);
+\foreach \n in {id,ch,sp,gt}{\draw[l] (f) |- (\n.west);}
+\draw[l] (id)--(m1); \draw[l] (ch)--(m2); \draw[l] (sp)--(m3);
+\draw[l] (m1) -| (s); \draw[l] (m2)--(s); \draw[l] (m3) -| (s); \draw[l] (s)--(hd); \draw[l] (hd.south)--(161,19.5);
+\draw[line width=.6pt,draw=org] (gt.east)--(129.8,5)--(129.8,48.2); 
+\draw[->,line width=.6pt,draw=org] (129.8,48.2) -| (m1.south); \node[t,text=org!90!black] at (120.6,49.4){$\alpha$};
+\draw[->,line width=.6pt,draw=org] (129.8,32.7) -| (m2.south); \node[t,text=org!90!black] at (120.6,33.9){$\beta$};
+\draw[->,line width=.6pt,draw=org] (129.8,15.7) -| (m3.south); \node[t,text=org!90!black] at (120.6,16.9){$\gamma$};
+\node[t,above=0mm of s,xshift=5mm,yshift=-1mm] {$\mathbf F_{\mathrm{out}}$};
+\node[t] at (33.5,19.5){output\\$7{\times}7{\times}1280$};
+\begin{scope}[on background layer]\node[draw=gry,densely dashed,rounded corners=1.5mm,line width=.5pt,fit={(53.2,-2.2)(141,60.6)},inner sep=0mm] (box){};\end{scope}
+\node[anchor=south,font=\bfseries\fontsize{8.5}{10}\selectfont,text=ink] at (box.north){Adaptive Attention module};
+\end{tikzpicture}\end{document}

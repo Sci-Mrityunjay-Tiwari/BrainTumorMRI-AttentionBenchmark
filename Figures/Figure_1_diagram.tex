@@ -1,0 +1,36 @@
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage[scaled=.92]{helvet}\renewcommand{\familydefault}{\sfdefault}
+\usepackage{tikz}\usetikzlibrary{positioning,arrows.meta,fit,backgrounds,calc}
+\definecolor{ink}{HTML}{1F2933}\definecolor{blu}{HTML}{1F5A8C}\definecolor{org}{HTML}{B4530A}\definecolor{grn}{HTML}{1B6E53}\definecolor{gry}{HTML}{6B6B6B}
+\begin{document}\fontsize{8}{9.6}\selectfont
+\begin{tikzpicture}[>={Stealth[length=1.7mm]},x=1mm,y=1mm,
+ b/.style={draw=#1!75!black,fill=#1!7,rounded corners=1mm,line width=.5pt,align=center,inner sep=1.4mm,text=ink},
+ b/.default=gry, l/.style={->,line width=.6pt,draw=ink}, h/.style={font=\bfseries\fontsize{8.5}{10}\selectfont,text=#1!85!black,anchor=west}]
+% stage 1
+\node[h=blu] at (0,59){1\enspace Data and audit};
+\node[b=blu,minimum width=40mm,minimum height=13mm] (int) at (20,49){\textbf{Internal collection}\\3,264 images, 4 classes\\2,870 pixel-unique};
+\node[b=blu,minimum width=40mm,minimum height=13mm] (aud) at (20,30){\textbf{Overlap audit}\\SHA-256, pixel hash,\\pHash, cross-correlation};
+\node[b=blu,minimum width=40mm,minimum height=13mm] (ext) at (20,11){\textbf{External test sets}\\BRISC, 1,000 images\\BDNeuro-MRI, 889 images};
+% stage 2
+\node[h=grn] at (49,59){2\enspace Partition and training};
+\node[b=grn,minimum width=40mm,minimum height=13mm] (tr) at (69,49){\textbf{Training}\quad 2,285\\\textbf{Validation}\quad 490\\\textbf{Test}\quad 489};
+\node[b=grn,minimum width=40mm,minimum height=13mm] (net) at (69,30){\textbf{Adaptive Attention}\\on EfficientNet-B0\\(Fig.~2)};
+\node[b=gry,minimum width=40mm,minimum height=13mm] (cmp) at (69,11){\textbf{Comparators}\\channel, spatial, CBAM, B0,\\ResNet50, GoogLeNet, VGG16};
+% stage 3
+\node[h=org] at (98,59){3\enspace Strata from the audit};
+\node[b=org,minimum width=33mm,minimum height=10.5mm] (c1) at (114.5,50.2){\textbf{Copy}\\pixel-identical in training};
+\node[b=org,minimum width=33mm,minimum height=10.5mm] (c2) at (114.5,30){\textbf{Near match}\\pHash $\leq$ 5 or NCC $\geq$ 0.98};
+\node[b=org,minimum width=33mm,minimum height=10.5mm] (c3) at (114.5,9.8){\textbf{Clean}\\no match in training};
+% stage 4
+\node[h=ink] at (139,59){4\enspace Questions answered};
+\node[b=gry,minimum width=41mm,minimum height=10mm] (q1) at (159.5,50.5){\textbf{Q1}\enspace Internal accuracy\\by stratum (Section 5.2)};
+\node[b=gry,minimum width=41mm,minimum height=10mm] (q2) at (159.5,37){\textbf{Q2}\enspace External accuracy\\by stratum (Section 5.3)};
+\node[b=gry,minimum width=41mm,minimum height=10mm] (q3) at (159.5,23.5){\textbf{Q3}\enspace Role of the gate and of\\preprocessing (Section 5.4)};
+\node[b=gry,minimum width=41mm,minimum height=10mm] (q4) at (159.5,10){\textbf{Q4}\enspace Faithfulness of the\\evidence maps (Section 5.5)};
+\draw[l] (int)--(aud); \draw[l] (ext)--(aud); \draw[l] (int)--(tr); \draw[l] (tr)--(net);
+\draw[l] (cmp)--(net);
+\coordinate (j) at (94,30); \draw[line width=.6pt,draw=ink] (net.east)--(j); 
+\foreach \x in {c1,c2,c3}{\draw[l] (j) |- (\x.west);}
+\coordinate (k) at (135,30); \foreach \x in {c1,c2,c3}{\draw[line width=.6pt,draw=ink] (\x.east) -| (k);}
+\foreach \x in {q1,q2,q3,q4}{\draw[l] (k) |- (\x.west);}
+\end{tikzpicture}\end{document}

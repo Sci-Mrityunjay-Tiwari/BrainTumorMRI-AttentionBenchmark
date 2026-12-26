@@ -1,0 +1,490 @@
+file,true,overlap_with_train,Adaptive attention,Spatial attention,Channel attention,GoogLeNet
+Testing/glioma_tumor/image(10).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,meningioma_tumor,meningioma_tumor
+Testing/glioma_tumor/image(19).jpg,glioma_tumor,clean,meningioma_tumor,no_tumor,no_tumor,no_tumor
+Testing/glioma_tumor/image(2).jpg,glioma_tumor,near,meningioma_tumor,no_tumor,meningioma_tumor,meningioma_tumor
+Testing/glioma_tumor/image(4).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,pituitary_tumor,glioma_tumor
+Testing/glioma_tumor/image(48).jpg,glioma_tumor,near,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Testing/glioma_tumor/image(54).jpg,glioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Testing/glioma_tumor/image(55).jpg,glioma_tumor,copy,glioma_tumor,glioma_tumor,meningioma_tumor,glioma_tumor
+Testing/glioma_tumor/image(59).jpg,glioma_tumor,copy,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Testing/glioma_tumor/image(71).jpg,glioma_tumor,copy,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Testing/glioma_tumor/image(72).jpg,glioma_tumor,copy,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Testing/glioma_tumor/image(78).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,meningioma_tumor,glioma_tumor
+Testing/glioma_tumor/image(81).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,meningioma_tumor,glioma_tumor
+Testing/glioma_tumor/image(91).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,meningioma_tumor,glioma_tumor
+Testing/meningioma_tumor/image(12).jpg,meningioma_tumor,copy,meningioma_tumor,meningioma_tumor,meningioma_tumor,no_tumor
+Testing/meningioma_tumor/image(16).jpg,meningioma_tumor,copy,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Testing/meningioma_tumor/image(26).jpg,meningioma_tumor,near,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Testing/meningioma_tumor/image(32).jpg,meningioma_tumor,copy,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Testing/meningioma_tumor/image(38).jpg,meningioma_tumor,copy,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Testing/meningioma_tumor/image(46).jpg,meningioma_tumor,copy,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Testing/meningioma_tumor/image(53).jpg,meningioma_tumor,copy,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Testing/meningioma_tumor/image(6).jpg,meningioma_tumor,copy,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Testing/meningioma_tumor/image(67).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Testing/meningioma_tumor/image(76).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Testing/meningioma_tumor/image(77).jpg,meningioma_tumor,copy,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Testing/meningioma_tumor/image(8).jpg,meningioma_tumor,copy,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Testing/meningioma_tumor/image(83).jpg,meningioma_tumor,near,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Testing/meningioma_tumor/image(84).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Testing/meningioma_tumor/image(87).jpg,meningioma_tumor,copy,meningioma_tumor,glioma_tumor,meningioma_tumor,meningioma_tumor
+Testing/meningioma_tumor/image(88).jpg,meningioma_tumor,copy,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Testing/meningioma_tumor/image(9).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,glioma_tumor
+Testing/meningioma_tumor/image(97).jpg,meningioma_tumor,clean,no_tumor,meningioma_tumor,meningioma_tumor,no_tumor
+Testing/no_tumor/image(11).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Testing/no_tumor/image(14).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Testing/no_tumor/image(15).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Testing/no_tumor/image(28).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Testing/no_tumor/image(29).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Testing/no_tumor/image(40).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Testing/no_tumor/image(44).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Testing/no_tumor/image(49).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Testing/no_tumor/image(5).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,meningioma_tumor
+Testing/no_tumor/image(53).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Testing/no_tumor/image(70).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Testing/no_tumor/image(72).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,pituitary_tumor
+Testing/no_tumor/image(77).jpg,no_tumor,near,no_tumor,no_tumor,no_tumor,pituitary_tumor
+Testing/no_tumor/image(78).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Testing/no_tumor/image(89).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,no_tumor
+Testing/no_tumor/image(92).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Testing/no_tumor/image(95).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Testing/pituitary_tumor/image(19).jpg,pituitary_tumor,copy,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Testing/pituitary_tumor/image(3).jpg,pituitary_tumor,copy,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Testing/pituitary_tumor/image(34).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Testing/pituitary_tumor/image(44).jpg,pituitary_tumor,copy,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Testing/pituitary_tumor/image(5).jpg,pituitary_tumor,copy,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Testing/pituitary_tumor/image(85).jpg,pituitary_tumor,copy,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Testing/pituitary_tumor/image(88).jpg,pituitary_tumor,copy,pituitary_tumor,meningioma_tumor,pituitary_tumor,pituitary_tumor
+Testing/pituitary_tumor/image(95).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/glioma_tumor/gg (102).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (11).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,pituitary_tumor
+Training/glioma_tumor/gg (113).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (117).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (148).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (150).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (152).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (173).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (181).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (182).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (188).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (189).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (192).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (201).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (204).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (214).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (216).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (220).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (227).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (23).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (231).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (232).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (233).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (236).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (24).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (240).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (244).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (249).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (26).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (276).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (284).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (287).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (291).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (293).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (300).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (301).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (325).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (337).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (34).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (348).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (35).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (352).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (356).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (366).jpg,glioma_tumor,clean,meningioma_tumor,meningioma_tumor,pituitary_tumor,meningioma_tumor
+Training/glioma_tumor/gg (372).jpg,glioma_tumor,clean,glioma_tumor,meningioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (377).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (38).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (387).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (388).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (389).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (394).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (400).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (406).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (41).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (410).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (411).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (414).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (435).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (437).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (442).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (45).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (458).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (459).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (462).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (465).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,meningioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (466).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,meningioma_tumor
+Training/glioma_tumor/gg (467).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (468).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (470).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (471).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,meningioma_tumor,meningioma_tumor
+Training/glioma_tumor/gg (475).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (476).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (480).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (487).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (488).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (489).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (496).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (503).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (505).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (508).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (511).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (513).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (526).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (527).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (532).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (562).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (563).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (566).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (577).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (578).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (593).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (604).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (613).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (620).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (621).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (625).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (629).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (644).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (646).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (657).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (660).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (662).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (664).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (683).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (686).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (69).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (692).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (697).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (7).jpg,glioma_tumor,copy,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (701).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (706).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (709).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,meningioma_tumor
+Training/glioma_tumor/gg (716).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (72).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (725).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (728).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (735).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (736).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (739).jpg,glioma_tumor,near,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (74).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (784).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (791).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (792).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (810).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (92).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/glioma_tumor/gg (97).jpg,glioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/meningioma_tumor/m (106).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,pituitary_tumor,meningioma_tumor
+Training/meningioma_tumor/m (108).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (11).jpg,meningioma_tumor,near,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (110).jpg,meningioma_tumor,near,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (111).jpg,meningioma_tumor,near,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (117).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (13).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (138).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (142).jpg,meningioma_tumor,near,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (144).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (151).jpg,meningioma_tumor,near,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (154).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,glioma_tumor
+Training/meningioma_tumor/m (156).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (16).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (169).jpg,meningioma_tumor,near,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (180).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (19).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (194).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (195).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (199).jpg,meningioma_tumor,clean,pituitary_tumor,meningioma_tumor,pituitary_tumor,meningioma_tumor
+Training/meningioma_tumor/m (23).jpg,meningioma_tumor,near,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (24).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (26).jpg,meningioma_tumor,clean,glioma_tumor,glioma_tumor,glioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (30).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (40).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (49).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,pituitary_tumor
+Training/meningioma_tumor/m (52).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (58).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (59).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (70).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (74).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m (95).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,glioma_tumor
+Training/meningioma_tumor/m1(10).jpg,meningioma_tumor,copy,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m1(101).jpg,meningioma_tumor,copy,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m1(106).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m1(108).jpg,meningioma_tumor,copy,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m1(119).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,glioma_tumor
+Training/meningioma_tumor/m1(129).jpg,meningioma_tumor,copy,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m1(158).jpg,meningioma_tumor,copy,meningioma_tumor,meningioma_tumor,meningioma_tumor,no_tumor
+Training/meningioma_tumor/m1(159).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m1(16).jpg,meningioma_tumor,copy,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m1(160).jpg,meningioma_tumor,copy,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m1(162).jpg,meningioma_tumor,copy,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m1(170).jpg,meningioma_tumor,copy,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m1(177).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m1(194).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m1(199).jpg,meningioma_tumor,copy,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m1(23).jpg,meningioma_tumor,near,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m1(30).jpg,meningioma_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/meningioma_tumor/m1(33).jpg,meningioma_tumor,near,meningioma_tumor,glioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m1(38).jpg,meningioma_tumor,near,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m1(40).jpg,meningioma_tumor,near,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m1(47).jpg,meningioma_tumor,near,meningioma_tumor,meningioma_tumor,meningioma_tumor,pituitary_tumor
+Training/meningioma_tumor/m1(62).jpg,meningioma_tumor,near,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m1(66).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,no_tumor
+Training/meningioma_tumor/m1(69).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m1(80).jpg,meningioma_tumor,clean,meningioma_tumor,glioma_tumor,pituitary_tumor,meningioma_tumor
+Training/meningioma_tumor/m1(85).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m1(86).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m1(9).jpg,meningioma_tumor,copy,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m2 (1).jpg,meningioma_tumor,near,glioma_tumor,meningioma_tumor,glioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m2 (105).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m2 (106).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m2 (11).jpg,meningioma_tumor,near,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m2 (112).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m2 (124).jpg,meningioma_tumor,clean,glioma_tumor,meningioma_tumor,glioma_tumor,glioma_tumor
+Training/meningioma_tumor/m2 (127).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m2 (128).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m2 (131).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,pituitary_tumor,meningioma_tumor
+Training/meningioma_tumor/m2 (132).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,pituitary_tumor,meningioma_tumor
+Training/meningioma_tumor/m2 (164).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m2 (169).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m2 (19).jpg,meningioma_tumor,near,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m2 (35).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m2 (40).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m2 (46).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m2 (51).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m2 (59).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m2 (6).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m2 (7).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m2 (74).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m2 (76).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m2 (79).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m2 (99).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (110).jpg,meningioma_tumor,near,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (113).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (114).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,pituitary_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (119).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (133).jpg,meningioma_tumor,clean,meningioma_tumor,glioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (141).jpg,meningioma_tumor,clean,glioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (142).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (147).jpg,meningioma_tumor,near,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (15).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (16).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (161).jpg,meningioma_tumor,clean,meningioma_tumor,glioma_tumor,pituitary_tumor,pituitary_tumor
+Training/meningioma_tumor/m3 (165).jpg,meningioma_tumor,copy,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (173).jpg,meningioma_tumor,near,meningioma_tumor,meningioma_tumor,meningioma_tumor,pituitary_tumor
+Training/meningioma_tumor/m3 (175).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,pituitary_tumor,pituitary_tumor
+Training/meningioma_tumor/m3 (186).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (189).jpg,meningioma_tumor,near,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (191).jpg,meningioma_tumor,clean,glioma_tumor,meningioma_tumor,glioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (2).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (211).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (212).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (223).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,pituitary_tumor
+Training/meningioma_tumor/m3 (23).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (24).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (240).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,glioma_tumor,pituitary_tumor
+Training/meningioma_tumor/m3 (246).jpg,meningioma_tumor,clean,meningioma_tumor,glioma_tumor,glioma_tumor,glioma_tumor
+Training/meningioma_tumor/m3 (25).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (39).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (43).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,glioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (47).jpg,meningioma_tumor,near,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (52).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,glioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (58).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (72).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (82).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (89).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (90).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (91).jpg,meningioma_tumor,near,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (93).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,glioma_tumor,meningioma_tumor
+Training/meningioma_tumor/m3 (97).jpg,meningioma_tumor,clean,meningioma_tumor,meningioma_tumor,meningioma_tumor,meningioma_tumor
+Training/no_tumor/image (12).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image (15).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image (20).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image (23).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image (40).jpg,no_tumor,near,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image (45).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image (59).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(106).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,meningioma_tumor
+Training/no_tumor/image(108).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(115).jpg,no_tumor,clean,no_tumor,meningioma_tumor,no_tumor,no_tumor
+Training/no_tumor/image(122).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(125).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(132).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(133).jpg,no_tumor,clean,meningioma_tumor,glioma_tumor,no_tumor,glioma_tumor
+Training/no_tumor/image(134).jpg,no_tumor,clean,no_tumor,meningioma_tumor,no_tumor,meningioma_tumor
+Training/no_tumor/image(137).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,glioma_tumor
+Training/no_tumor/image(138).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(146).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(148).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(149).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(155).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(157).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(160).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(162).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(163).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(174).jpg,no_tumor,near,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(177).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(179).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(182).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(189).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(198).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,pituitary_tumor
+Training/no_tumor/image(200).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(204).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(213).jpg,no_tumor,near,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(215).jpg,no_tumor,near,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(222).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(233).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(235).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(239).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(244).jpg,no_tumor,near,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(247).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(251).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(255).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(259).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(274).jpg,no_tumor,clean,no_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/no_tumor/image(276).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(287).jpg,no_tumor,near,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(29).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(300).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(302).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(315).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(324).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(54).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(61).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(65).jpg,no_tumor,copy,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(82).jpg,no_tumor,near,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(90).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,no_tumor
+Training/no_tumor/image(91).jpg,no_tumor,clean,no_tumor,no_tumor,no_tumor,no_tumor
+Training/pituitary_tumor/p (104).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (131).jpg,pituitary_tumor,copy,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (135).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (137).jpg,pituitary_tumor,copy,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (139).jpg,pituitary_tumor,near,pituitary_tumor,meningioma_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (154).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (161).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (164).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (17).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (173).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (187).jpg,pituitary_tumor,clean,pituitary_tumor,meningioma_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (188).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (189).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (190).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (194).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (203).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (210).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (218).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (22).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (224).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (229).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (236).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (237).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (248).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (262).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (264).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (267).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (269).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (274).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (277).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (279).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (280).jpg,pituitary_tumor,clean,pituitary_tumor,glioma_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (284).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (288).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (298).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (307).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (319).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (330).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (334).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (337).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (34).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (340).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (345).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (351).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (355).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (363).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (367).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (368).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (38).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (385).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (389).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (409).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (417).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (424).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (428).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (429).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (431).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (434).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (44).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (458).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (460).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (465).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (474).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (480).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (482).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (487).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (49).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (490).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (491).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (506).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (509).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (511).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (521).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (528).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (530).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (539).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (54).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (540).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (549).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (550).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (560).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (565).jpg,pituitary_tumor,copy,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (567).jpg,pituitary_tumor,copy,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (568).jpg,pituitary_tumor,copy,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (57).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (573).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (575).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (578).jpg,pituitary_tumor,copy,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (591).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (596).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (597).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (599).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (601).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (605).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (620).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (623).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (64).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (646).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (647).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (656).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (66).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (667).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (674).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (675).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (689).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (690).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (699).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (71).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (710).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (723).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (724).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (729).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (73).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (74).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (749).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (756).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (758).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (766).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (767).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (777).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (783).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (784).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (791).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (803).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (809).jpg,pituitary_tumor,near,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (826).jpg,pituitary_tumor,copy,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor
+Training/pituitary_tumor/p (95).jpg,pituitary_tumor,clean,pituitary_tumor,pituitary_tumor,pituitary_tumor,pituitary_tumor

@@ -1,0 +1,811 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="518.4pt" height="356.4pt" viewBox="0 0 518.4 356.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-26T18:44:53.396537</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 356.4 
+L 518.4 356.4 
+L 518.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 43.293365 160.738069 
+L 181.261885 160.738069 
+L 181.261885 22.769548 
+L 43.293365 22.769548 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p715a6b41ed)">
+    <image xlink:href="data:image/png;base64,
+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" id="imagef7f9e72f01" transform="scale(1 -1) translate(0 -138)" x="43.2" y="-22.8" width="138" height="138"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="60.53943" y="169.33426" transform="rotate(-0 60.53943 169.33426)">Glioma</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="95.03156" y="169.33426" transform="rotate(-0 95.03156 169.33426)">Mening.</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="129.52369" y="169.33426" transform="rotate(-0 129.52369 169.33426)">No tum.</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="164.01582" y="169.33426" transform="rotate(-0 164.01582 169.33426)">Pituitary</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: end" x="39.793365" y="42.563709" transform="rotate(-0 39.793365 42.563709)">Glioma</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: end" x="39.793365" y="77.055839" transform="rotate(-0 39.793365 77.055839)">Mening.</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: end" x="39.793365" y="111.547969" transform="rotate(-0 39.793365 111.547969)">No tum.</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: end" x="39.793365" y="146.040099" transform="rotate(-0 39.793365 146.040099)">Pituitary</text>
+     </g>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="8.824459" y="91.753809" transform="rotate(-90 8.824459 91.753809)">True class</text>
+    </g>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="60.53943" y="42.085926" transform="rotate(-0 60.53943 42.085926)">134</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="95.03156" y="42.085926" transform="rotate(-0 95.03156 42.085926)">5</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="129.52369" y="42.085926" transform="rotate(-0 129.52369 42.085926)">0</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="164.01582" y="42.085926" transform="rotate(-0 164.01582 42.085926)">0</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="60.53943" y="76.578056" transform="rotate(-0 60.53943 76.578056)">5</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="95.03156" y="76.578056" transform="rotate(-0 95.03156 76.578056)">132</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="129.52369" y="76.578056" transform="rotate(-0 129.52369 76.578056)">1</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="164.01582" y="76.578056" transform="rotate(-0 164.01582 76.578056)">2</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="60.53943" y="111.070186" transform="rotate(-0 60.53943 111.070186)">0</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="95.03156" y="111.070186" transform="rotate(-0 95.03156 111.070186)">1</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="129.52369" y="111.070186" transform="rotate(-0 129.52369 111.070186)">74</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="164.01582" y="111.070186" transform="rotate(-0 164.01582 111.070186)">0</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="60.53943" y="145.562316" transform="rotate(-0 60.53943 145.562316)">0</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="95.03156" y="145.562316" transform="rotate(-0 95.03156 145.562316)">0</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="129.52369" y="145.562316" transform="rotate(-0 129.52369 145.562316)">0</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="164.01582" y="145.562316" transform="rotate(-0 164.01582 145.562316)">135</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif" transform="translate(71.1495 8.062517)">Internal test, all images</text>
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif" transform="translate(68.141375 16.769548)">n = 489, accuracy 97.1%</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_3">
+    <path d="M 187.262365 160.738069 
+L 325.230886 160.738069 
+L 325.230886 22.769548 
+L 187.262365 22.769548 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#pbe4a773562)">
+    <image xlink:href="data:image/png;base64,
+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" id="image70dd7a1eec" transform="scale(1 -1) translate(0 -138)" x="187.2" y="-22.8" width="138" height="138"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_5">
+     <g id="line2d_9"/>
+     <g id="text_27">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="204.50843" y="169.33426" transform="rotate(-0 204.50843 169.33426)">Glioma</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_10"/>
+     <g id="text_28">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="239.00056" y="169.33426" transform="rotate(-0 239.00056 169.33426)">Mening.</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_11"/>
+     <g id="text_29">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="273.49269" y="169.33426" transform="rotate(-0 273.49269 169.33426)">No tum.</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_12"/>
+     <g id="text_30">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="307.984821" y="169.33426" transform="rotate(-0 307.984821 169.33426)">Pituitary</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_5">
+     <g id="line2d_13"/>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_14"/>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_15"/>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_16"/>
+    </g>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="204.50843" y="42.085926" transform="rotate(-0 204.50843 42.085926)">247</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="239.00056" y="42.085926" transform="rotate(-0 239.00056 42.085926)">6</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="273.49269" y="42.085926" transform="rotate(-0 273.49269 42.085926)">0</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="307.984821" y="42.085926" transform="rotate(-0 307.984821 42.085926)">1</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="204.50843" y="76.578056" transform="rotate(-0 204.50843 76.578056)">10</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="239.00056" y="76.578056" transform="rotate(-0 239.00056 76.578056)">294</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="273.49269" y="76.578056" transform="rotate(-0 273.49269 76.578056)">0</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="307.984821" y="76.578056" transform="rotate(-0 307.984821 76.578056)">2</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="204.50843" y="111.070186" transform="rotate(-0 204.50843 111.070186)">4</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="239.00056" y="111.070186" transform="rotate(-0 239.00056 111.070186)">9</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="273.49269" y="111.070186" transform="rotate(-0 273.49269 111.070186)">123</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="307.984821" y="111.070186" transform="rotate(-0 307.984821 111.070186)">4</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="204.50843" y="145.562316" transform="rotate(-0 204.50843 145.562316)">0</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="239.00056" y="145.562316" transform="rotate(-0 239.00056 145.562316)">0</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="273.49269" y="145.562316" transform="rotate(-0 273.49269 145.562316)">1</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="307.984821" y="145.562316" transform="rotate(-0 307.984821 145.562316)">299</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif" transform="translate(223.79225 8.062517)">BRISC, all images</text>
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif" transform="translate(208.77475 16.769548)">n = 1,000, accuracy 96.3%</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_4">
+    <path d="M 331.231366 160.738069 
+L 469.199886 160.738069 
+L 469.199886 22.769548 
+L 331.231366 22.769548 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p627e6e3d73)">
+    <image xlink:href="data:image/png;base64,
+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" id="image2c04ec8398" transform="scale(1 -1) translate(0 -138)" x="331.2" y="-22.8" width="138" height="138"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_9">
+     <g id="line2d_17"/>
+     <g id="text_48">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="348.477431" y="169.33426" transform="rotate(-0 348.477431 169.33426)">Glioma</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_18"/>
+     <g id="text_49">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="382.969561" y="169.33426" transform="rotate(-0 382.969561 169.33426)">Mening.</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_19"/>
+     <g id="text_50">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="417.461691" y="169.33426" transform="rotate(-0 417.461691 169.33426)">No tum.</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_20"/>
+     <g id="text_51">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="451.953821" y="169.33426" transform="rotate(-0 451.953821 169.33426)">Pituitary</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_9">
+     <g id="line2d_21"/>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_22"/>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_23"/>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_24"/>
+    </g>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="348.477431" y="42.085926" transform="rotate(-0 348.477431 42.085926)">304</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="382.969561" y="42.085926" transform="rotate(-0 382.969561 42.085926)">10</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="417.461691" y="42.085926" transform="rotate(-0 417.461691 42.085926)">3</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="451.953821" y="42.085926" transform="rotate(-0 451.953821 42.085926)">11</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="348.477431" y="76.578056" transform="rotate(-0 348.477431 76.578056)">9</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="382.969561" y="76.578056" transform="rotate(-0 382.969561 76.578056)">210</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="417.461691" y="76.578056" transform="rotate(-0 417.461691 76.578056)">0</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="451.953821" y="76.578056" transform="rotate(-0 451.953821 76.578056)">2</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="348.477431" y="111.070186" transform="rotate(-0 348.477431 111.070186)">7</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="382.969561" y="111.070186" transform="rotate(-0 382.969561 111.070186)">1</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="417.461691" y="111.070186" transform="rotate(-0 417.461691 111.070186)">108</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="451.953821" y="111.070186" transform="rotate(-0 451.953821 111.070186)">2</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="348.477431" y="145.562316" transform="rotate(-0 348.477431 145.562316)">1</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="382.969561" y="145.562316" transform="rotate(-0 382.969561 145.562316)">3</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="417.461691" y="145.562316" transform="rotate(-0 417.461691 145.562316)">6</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="451.953821" y="145.562316" transform="rotate(-0 451.953821 145.562316)">212</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif" transform="translate(354.871876 8.062517)">BDNeuro-MRI, all images</text>
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif" transform="translate(356.079376 16.769548)">n = 889, accuracy 93.8%</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_5">
+    <path d="M 43.293365 333.184162 
+L 181.261885 333.184162 
+L 181.261885 195.215642 
+L 43.293365 195.215642 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#pffa81ae35c)">
+    <image xlink:href="data:image/png;base64,
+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" id="image8e2fb066d4" transform="scale(1 -1) translate(0 -138)" x="43.2" y="-195.12" width="138" height="138"/>
+   </g>
+   <g id="matplotlib.axis_7">
+    <g id="xtick_13">
+     <g id="line2d_25"/>
+     <g id="text_69">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="60.53943" y="341.780354" transform="rotate(-0 60.53943 341.780354)">Glioma</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_26"/>
+     <g id="text_70">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="95.03156" y="341.780354" transform="rotate(-0 95.03156 341.780354)">Mening.</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_27"/>
+     <g id="text_71">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="129.52369" y="341.780354" transform="rotate(-0 129.52369 341.780354)">No tum.</text>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_28"/>
+     <g id="text_72">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="164.01582" y="341.780354" transform="rotate(-0 164.01582 341.780354)">Pituitary</text>
+     </g>
+    </g>
+    <g id="text_73">
+     <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="112.277625" y="353.077717" transform="rotate(-0 112.277625 353.077717)">Predicted class</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_8">
+    <g id="ytick_13">
+     <g id="line2d_29"/>
+     <g id="text_74">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: end" x="39.793365" y="215.009803" transform="rotate(-0 39.793365 215.009803)">Glioma</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_30"/>
+     <g id="text_75">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: end" x="39.793365" y="249.501933" transform="rotate(-0 39.793365 249.501933)">Mening.</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_31"/>
+     <g id="text_76">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: end" x="39.793365" y="283.994063" transform="rotate(-0 39.793365 283.994063)">No tum.</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_32"/>
+     <g id="text_77">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: end" x="39.793365" y="318.486193" transform="rotate(-0 39.793365 318.486193)">Pituitary</text>
+     </g>
+    </g>
+    <g id="text_78">
+     <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="8.824459" y="264.199902" transform="rotate(-90 8.824459 264.199902)">True class</text>
+    </g>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="60.53943" y="214.53202" transform="rotate(-0 60.53943 214.53202)">102</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="95.03156" y="214.53202" transform="rotate(-0 95.03156 214.53202)">3</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="129.52369" y="214.53202" transform="rotate(-0 129.52369 214.53202)">0</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="164.01582" y="214.53202" transform="rotate(-0 164.01582 214.53202)">0</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="60.53943" y="249.02415" transform="rotate(-0 60.53943 249.02415)">4</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="95.03156" y="249.02415" transform="rotate(-0 95.03156 249.02415)">86</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="129.52369" y="249.02415" transform="rotate(-0 129.52369 249.02415)">1</text>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="164.01582" y="249.02415" transform="rotate(-0 164.01582 249.02415)">1</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="60.53943" y="283.51628" transform="rotate(-0 60.53943 283.51628)">0</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="95.03156" y="283.51628" transform="rotate(-0 95.03156 283.51628)">1</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="129.52369" y="283.51628" transform="rotate(-0 129.52369 283.51628)">30</text>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="164.01582" y="283.51628" transform="rotate(-0 164.01582 283.51628)">0</text>
+   </g>
+   <g id="text_91">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="60.53943" y="318.00841" transform="rotate(-0 60.53943 318.00841)">0</text>
+   </g>
+   <g id="text_92">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="95.03156" y="318.00841" transform="rotate(-0 95.03156 318.00841)">0</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="129.52369" y="318.00841" transform="rotate(-0 129.52369 318.00841)">0</text>
+   </g>
+   <g id="text_94">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="164.01582" y="318.00841" transform="rotate(-0 164.01582 318.00841)">87</text>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif" transform="translate(65.5895 180.508611)">Internal test, clean images</text>
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif" transform="translate(68.141375 189.215642)">n = 315, accuracy 96.8%</text>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g id="patch_6">
+    <path d="M 187.262365 333.184162 
+L 325.230886 333.184162 
+L 325.230886 195.215642 
+L 187.262365 195.215642 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#pc60f03d166)">
+    <image xlink:href="data:image/png;base64,
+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" id="image41c1d60843" transform="scale(1 -1) translate(0 -138)" x="187.2" y="-195.12" width="138" height="138"/>
+   </g>
+   <g id="matplotlib.axis_9">
+    <g id="xtick_17">
+     <g id="line2d_33"/>
+     <g id="text_96">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="204.50843" y="341.780354" transform="rotate(-0 204.50843 341.780354)">Glioma</text>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_34"/>
+     <g id="text_97">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="239.00056" y="341.780354" transform="rotate(-0 239.00056 341.780354)">Mening.</text>
+     </g>
+    </g>
+    <g id="xtick_19">
+     <g id="line2d_35"/>
+     <g id="text_98">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="273.49269" y="341.780354" transform="rotate(-0 273.49269 341.780354)">No tum.</text>
+     </g>
+    </g>
+    <g id="xtick_20">
+     <g id="line2d_36"/>
+     <g id="text_99">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="307.984821" y="341.780354" transform="rotate(-0 307.984821 341.780354)">Pituitary</text>
+     </g>
+    </g>
+    <g id="text_100">
+     <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="256.246625" y="353.077717" transform="rotate(-0 256.246625 353.077717)">Predicted class</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_10">
+    <g id="ytick_17">
+     <g id="line2d_37"/>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_38"/>
+    </g>
+    <g id="ytick_19">
+     <g id="line2d_39"/>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_40"/>
+    </g>
+   </g>
+   <g id="text_101">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="204.50843" y="214.53202" transform="rotate(-0 204.50843 214.53202)">182</text>
+   </g>
+   <g id="text_102">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="239.00056" y="214.53202" transform="rotate(-0 239.00056 214.53202)">6</text>
+   </g>
+   <g id="text_103">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="273.49269" y="214.53202" transform="rotate(-0 273.49269 214.53202)">0</text>
+   </g>
+   <g id="text_104">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="307.984821" y="214.53202" transform="rotate(-0 307.984821 214.53202)">1</text>
+   </g>
+   <g id="text_105">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="204.50843" y="249.02415" transform="rotate(-0 204.50843 249.02415)">4</text>
+   </g>
+   <g id="text_106">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="239.00056" y="249.02415" transform="rotate(-0 239.00056 249.02415)">154</text>
+   </g>
+   <g id="text_107">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="273.49269" y="249.02415" transform="rotate(-0 273.49269 249.02415)">0</text>
+   </g>
+   <g id="text_108">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="307.984821" y="249.02415" transform="rotate(-0 307.984821 249.02415)">2</text>
+   </g>
+   <g id="text_109">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="204.50843" y="283.51628" transform="rotate(-0 204.50843 283.51628)">4</text>
+   </g>
+   <g id="text_110">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="239.00056" y="283.51628" transform="rotate(-0 239.00056 283.51628)">9</text>
+   </g>
+   <g id="text_111">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="273.49269" y="283.51628" transform="rotate(-0 273.49269 283.51628)">122</text>
+   </g>
+   <g id="text_112">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="307.984821" y="283.51628" transform="rotate(-0 307.984821 283.51628)">4</text>
+   </g>
+   <g id="text_113">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="204.50843" y="318.00841" transform="rotate(-0 204.50843 318.00841)">0</text>
+   </g>
+   <g id="text_114">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="239.00056" y="318.00841" transform="rotate(-0 239.00056 318.00841)">0</text>
+   </g>
+   <g id="text_115">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="273.49269" y="318.00841" transform="rotate(-0 273.49269 318.00841)">0</text>
+   </g>
+   <g id="text_116">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="307.984821" y="318.00841" transform="rotate(-0 307.984821 318.00841)">233</text>
+   </g>
+   <g id="text_117">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif" transform="translate(225.34725 180.508611)">BRISC, no match</text>
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif" transform="translate(212.110375 189.215642)">n = 721, accuracy 95.8%</text>
+   </g>
+  </g>
+  <g id="axes_6">
+   <g id="patch_7">
+    <path d="M 331.231366 333.184162 
+L 469.199886 333.184162 
+L 469.199886 195.215642 
+L 331.231366 195.215642 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p10f84a8c35)">
+    <image xlink:href="data:image/png;base64,
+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" id="image679cba8d2b" transform="scale(1 -1) translate(0 -138)" x="331.2" y="-195.12" width="138" height="138"/>
+   </g>
+   <g id="matplotlib.axis_11">
+    <g id="xtick_21">
+     <g id="line2d_41"/>
+     <g id="text_118">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="348.477431" y="341.780354" transform="rotate(-0 348.477431 341.780354)">Glioma</text>
+     </g>
+    </g>
+    <g id="xtick_22">
+     <g id="line2d_42"/>
+     <g id="text_119">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="382.969561" y="341.780354" transform="rotate(-0 382.969561 341.780354)">Mening.</text>
+     </g>
+    </g>
+    <g id="xtick_23">
+     <g id="line2d_43"/>
+     <g id="text_120">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="417.461691" y="341.780354" transform="rotate(-0 417.461691 341.780354)">No tum.</text>
+     </g>
+    </g>
+    <g id="xtick_24">
+     <g id="line2d_44"/>
+     <g id="text_121">
+      <text style="font-size: 7px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="451.953821" y="341.780354" transform="rotate(-0 451.953821 341.780354)">Pituitary</text>
+     </g>
+    </g>
+    <g id="text_122">
+     <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="400.215626" y="353.077717" transform="rotate(-0 400.215626 353.077717)">Predicted class</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_12">
+    <g id="ytick_21">
+     <g id="line2d_45"/>
+    </g>
+    <g id="ytick_22">
+     <g id="line2d_46"/>
+    </g>
+    <g id="ytick_23">
+     <g id="line2d_47"/>
+    </g>
+    <g id="ytick_24">
+     <g id="line2d_48"/>
+    </g>
+   </g>
+   <g id="text_123">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="348.477431" y="214.53202" transform="rotate(-0 348.477431 214.53202)">209</text>
+   </g>
+   <g id="text_124">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="382.969561" y="214.53202" transform="rotate(-0 382.969561 214.53202)">9</text>
+   </g>
+   <g id="text_125">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="417.461691" y="214.53202" transform="rotate(-0 417.461691 214.53202)">3</text>
+   </g>
+   <g id="text_126">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="451.953821" y="214.53202" transform="rotate(-0 451.953821 214.53202)">1</text>
+   </g>
+   <g id="text_127">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="348.477431" y="249.02415" transform="rotate(-0 348.477431 249.02415)">6</text>
+   </g>
+   <g id="text_128">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="382.969561" y="249.02415" transform="rotate(-0 382.969561 249.02415)">117</text>
+   </g>
+   <g id="text_129">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="417.461691" y="249.02415" transform="rotate(-0 417.461691 249.02415)">0</text>
+   </g>
+   <g id="text_130">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="451.953821" y="249.02415" transform="rotate(-0 451.953821 249.02415)">0</text>
+   </g>
+   <g id="text_131">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="348.477431" y="283.51628" transform="rotate(-0 348.477431 283.51628)">5</text>
+   </g>
+   <g id="text_132">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="382.969561" y="283.51628" transform="rotate(-0 382.969561 283.51628)">0</text>
+   </g>
+   <g id="text_133">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="417.461691" y="283.51628" transform="rotate(-0 417.461691 283.51628)">61</text>
+   </g>
+   <g id="text_134">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="451.953821" y="283.51628" transform="rotate(-0 451.953821 283.51628)">1</text>
+   </g>
+   <g id="text_135">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="348.477431" y="318.00841" transform="rotate(-0 348.477431 318.00841)">1</text>
+   </g>
+   <g id="text_136">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="382.969561" y="318.00841" transform="rotate(-0 382.969561 318.00841)">3</text>
+   </g>
+   <g id="text_137">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="417.461691" y="318.00841" transform="rotate(-0 417.461691 318.00841)">3</text>
+   </g>
+   <g id="text_138">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="451.953821" y="318.00841" transform="rotate(-0 451.953821 318.00841)">128</text>
+   </g>
+   <g id="text_139">
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif" transform="translate(356.426876 180.508611)">BDNeuro-MRI, no match</text>
+    <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif" transform="translate(356.079376 189.215642)">n = 547, accuracy 94.1%</text>
+   </g>
+  </g>
+  <g id="axes_7">
+   <g id="patch_8">
+    <path d="M 475.588484 297.885896 
+L 484.153415 297.885896 
+L 484.153415 58.067815 
+L 475.588484 58.067815 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAACMAAAPnCAYAAAClSPVmAAAFOUlEQVR4Xu3dwYorRxAFUdno/3/XC4P0wOtpQywGbsKJ/UDRGXUrK6Vp/fXPv9/va4S/R9bxHxbzxHvHGGV6Zkrg9/c1EzNbT2aqTFOLeQ8ps/Vktsq0s7GV6cxxMCTN1G6ymOe2c+g8UKYnpp6MFuJEmbacGTqatp7MVJmmFmMkImcqRiKcqcgZzlSmDkqLOSGwnDlSJiORn5EzPr2tcOZ/Rq87KNONs2noaOLMEWf0M/qZiKsKZyo+4uFMRT/DmYp+hjMV/cwJZ7QQJ8o0NSyytTlTeb+G5mhTu8linpAzcqain+FMRc5wpmIkwpmK0StnKvoZzlT0M5yp6GdOOKOFOFGmqZmeFoIzFS0EZypaCM5U9DOcqehnOFPRz3Cmop/hTEU/w5mKfuaEM1qIE2VaG73uvIVx6slYzBNaCDlT0UJwpqKf4UzFSIQzFf0MZyr6Gc5U9DOcqehnTjijhThRpqmZnhaCMxUtBGcqWgjOVPQznKnoZzhT0c9wpqKf4UxFP8OZin6GM5X35+vrlD9i9Go3Vcac2dnZW09mqkxTi3FVEXqV90fOHGgh5IytXRlzRs7ImYZ+RuhV9DOcqcgZzlR8lHzCGWU6Uaatq8rHSypcVRpyRs5UtJ2cqcgZzlT0M5ypyBnOVHyDkTOV93foc8GpKYTFPPH+VMt+EWV6LJOt/QBnnp35xa1aUaYTAsuZE2Wa2k1aCM5U5AxnKsZonKkYo3Gm4h+BOVORM5yp6IE5U3HXPuGMq8qJMo2N0Xx6+zNTZZpajJyRMxXXW85U/CMwZyrOJs5UfLueMxU5w5mKfoYzFfemE844Dk6UaWuM5r2dD0yVaWoxPr3lTEXOcKbCGc5UvAyHMxU5w5mKuzZnKsZonKk4m0444zg4UaatMZpvvT4wVaapxcgZzlT84wxnKs4mzlScTZypuN5ypuLrB5ypyBnOVDjDmYqz6YQzRiInyrQ2et15q/TUk7GYJ4xE5EzF6JUzFTnDmYqrCmcqcoYzFf0MZyreKc2Zin7mhDM+VTlRpqmZnq3NmYqrCmcqcoYzFf0MZypyhjMVIxHOVIxeOVNxb+JMRT9zwhlb+0SZtkavXlLxwFSZphYjZzhT0UJwpmL0ypmK9wNzpqKf4UxFP8OZin6GMxU5w5mKfuaEM0avJ8pk9KpMlTVnvNjkR6bKNLUYLYTQq7iqcKYiZzhTkTOcqXCGMxVnE2cqcuaEM7b2iTKtjUSM0YzREnJGzlS0EJypyBnOVOQMZypyhjMVOcOZipzhTEXOnHDG1j5RJqNXZapwhjOVNWfq+n+PqSdjMU9oO4VeRQ/Mmcr789k5nBwHJwSWMyfKNLWb9DOcqcgZzlTkzAlnbO0TZdJCKFOFM5ypbDnz2pmIbD2ZqTJNLUbbKfQqnOFMhTOcqXCGMxU9MGcqcuaEM8p0okyut8pU2XLGGO2BqTJNLcbZxJkKZzhT4QxnKpzhTEUPzJmKnOFMhTMnnFGmE2XaGokYoxmjReQMZyqc4UyFM5ypcIYzFT0wZypyhjMVznCmwhnOVDhzwhlt54kybY3rv37O72emyjS1GM7Imcr7JWfkTOP9+n7aX/wiUwlsMU/IGWdTRc5wpiJnOFORM5ypcOaEM46DE2WaujfZ2pypyBnOVOQMZypyhjMVOcOZipzhTEXOcKYiZzhTkTOcqbxffp74Z4xe7aYKZzhTWXNm57fZpp6MxTyh7RR6FddbzlTkDGcqcoYzFTnDmYqc4UxFzpxwxtY+Uaap+YytzZmKnOFMRc5wpvIHV6Agin2IVvAAAAAASUVORK5CYII=" id="image2cd64d64ff" transform="scale(1 -1) translate(0 -239.76)" x="475.68" y="-58.08" width="8.4" height="239.76"/>
+   <g id="matplotlib.axis_13"/>
+   <g id="matplotlib.axis_14">
+    <g id="ytick_25">
+     <g id="line2d_49">
+      <defs>
+       <path id="ma33d52267c" d="M 0 0 
+L 3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#ma33d52267c" x="484.153415" y="297.885896" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_140">
+      <text style="font-size: 7.5px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: start" x="491.153415" y="300.615999" transform="rotate(-0 491.153415 300.615999)">0</text>
+     </g>
+    </g>
+    <g id="ytick_26">
+     <g id="line2d_50">
+      <g>
+       <use xlink:href="#ma33d52267c" x="484.153415" y="249.92228" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_141">
+      <text style="font-size: 7.5px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: start" x="491.153415" y="252.652383" transform="rotate(-0 491.153415 252.652383)">20</text>
+     </g>
+    </g>
+    <g id="ytick_27">
+     <g id="line2d_51">
+      <g>
+       <use xlink:href="#ma33d52267c" x="484.153415" y="201.958664" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_142">
+      <text style="font-size: 7.5px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: start" x="491.153415" y="204.688766" transform="rotate(-0 491.153415 204.688766)">40</text>
+     </g>
+    </g>
+    <g id="ytick_28">
+     <g id="line2d_52">
+      <g>
+       <use xlink:href="#ma33d52267c" x="484.153415" y="153.995047" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_143">
+      <text style="font-size: 7.5px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: start" x="491.153415" y="156.72515" transform="rotate(-0 491.153415 156.72515)">60</text>
+     </g>
+    </g>
+    <g id="ytick_29">
+     <g id="line2d_53">
+      <g>
+       <use xlink:href="#ma33d52267c" x="484.153415" y="106.031431" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_144">
+      <text style="font-size: 7.5px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: start" x="491.153415" y="108.761533" transform="rotate(-0 491.153415 108.761533)">80</text>
+     </g>
+    </g>
+    <g id="ytick_30">
+     <g id="line2d_54">
+      <g>
+       <use xlink:href="#ma33d52267c" x="484.153415" y="58.067815" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_145">
+      <text style="font-size: 7.5px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: start" x="491.153415" y="60.797917" transform="rotate(-0 491.153415 60.797917)">100</text>
+     </g>
+    </g>
+    <g id="text_146">
+     <text style="font-size: 8px; font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle" x="513.489743" y="177.976855" transform="rotate(-90 513.489743 177.976855)">Share of the true class (%)</text>
+    </g>
+   </g>
+   <g id="LineCollection_1"/>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p715a6b41ed">
+   <rect x="43.293365" y="22.769548" width="137.96852" height="137.96852"/>
+  </clipPath>
+  <clipPath id="pbe4a773562">
+   <rect x="187.262365" y="22.769548" width="137.96852" height="137.96852"/>
+  </clipPath>
+  <clipPath id="p627e6e3d73">
+   <rect x="331.231366" y="22.769548" width="137.96852" height="137.96852"/>
+  </clipPath>
+  <clipPath id="pffa81ae35c">
+   <rect x="43.293365" y="195.215642" width="137.96852" height="137.96852"/>
+  </clipPath>
+  <clipPath id="pc60f03d166">
+   <rect x="187.262365" y="195.215642" width="137.96852" height="137.96852"/>
+  </clipPath>
+  <clipPath id="p10f84a8c35">
+   <rect x="331.231366" y="195.215642" width="137.96852" height="137.96852"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -25,3 +25,13 @@ resources/project/
 # MATLAB generated/cache directories
 slprj/
 *.log
+
+# Datasets and local output
+/BrainTumorDataset/
+/brisc2025/
+/BDNeuro-MRI*/
+/EvaluationResults/
+/Reproduction/MATLAB/figures_*/
+/Reproduction/MATLAB/figure_data_matlab.mat
+/Reproduction/Python/my_*/
+__pycache__/
